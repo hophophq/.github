@@ -7,7 +7,7 @@
 <h3 align="center">HopHop</h3>
 
 <p align="center">
-  AI agents for service companies.
+  The operating system for every service business.
   <br>
   <a href="https://www.hophop.ai/"><strong>Learn more »</strong></a>
 </p>
